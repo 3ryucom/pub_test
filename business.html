@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>事業内容 | Midberry Corp.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <a class="brand" href="index.html">Midberry Corp.</a>
+        <button class="mobile-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">トップ</a></li>
+            <li><a href="business.html">事業内容</a></li>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="contact.php">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav" id="mobile-nav" role="menu" aria-hidden="true">
+          <a href="index.html">トップ</a>
+          <a href="business.html">事業内容</a>
+          <a href="company.html">会社概要</a>
+          <a href="contact.php">お問い合わせ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-container">
+          <div>
+            <h1 class="section-title">事業内容</h1>
+            <p class="section-subtitle">
+              Midberry Corp.はシステム開発を中心に、企業の課題に沿ったデジタルソリューションを提供しています。確かな技術と温かみのあるデザインで、IT投資の効果を最大化します。
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>エンタープライズシステム開発</h3>
+              <p>大規模業務システムからWebアプリケーションまで、柔軟なアーキテクチャ設計とアジャイル開発でスピーディに提供します。</p>
+            </article>
+            <article class="card">
+              <h3>クラウドインフラ最適化</h3>
+              <p>AWS・Azure・GCPを活用したインフラ構築・移行を支援。運用自動化やコスト最適化も含めてサポートします。</p>
+            </article>
+            <article class="card">
+              <h3>データ活用プラットフォーム</h3>
+              <p>データ基盤の構築からBI導入、機械学習プロジェクトまで、意思決定を支えるデータ活用を伴走します。</p>
+            </article>
+            <article class="card">
+              <h3>保守運用・SRE</h3>
+              <p>24/365の運用監視や障害対応、継続的改善を通じて、安定稼働とユーザー体験の維持向上を実現します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-container">
+          <div>
+            <h2 class="section-title">プロジェクトの進め方</h2>
+            <p class="section-subtitle">
+              ビジョンに沿った開発を実現するために、フェーズごとに丁寧なコミュニケーションを心掛けています。
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>01. Discover</h3>
+              <p>ヒアリングと現状分析を行い、課題と成功指標を明確化します。ワークショップで合意形成もサポート。</p>
+            </article>
+            <article class="card">
+              <h3>02. Design</h3>
+              <p>体験設計・UIプロトタイピング・アーキテクチャ設計を並行して進め、実装の土台を固めます。</p>
+            </article>
+            <article class="card">
+              <h3>03. Develop</h3>
+              <p>アジャイルな開発プロセスで短いサイクルで価値を提供。自動テストやコードレビューで品質を担保します。</p>
+            </article>
+            <article class="card">
+              <h3>04. Delight</h3>
+              <p>リリース後も改善を継続。データ分析を活用し、ユーザー体験とビジネス成果の最大化を図ります。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© <span id="year"></span> Midberry Corp. All rights reserved.</small>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+        <a href="#">Qiita</a>
+      </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

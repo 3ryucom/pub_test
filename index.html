@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midberry Corp. | システムで未来を彩る</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <a class="brand" href="index.html">Midberry Corp.</a>
+        <button class="mobile-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">トップ</a></li>
+            <li><a href="business.html">事業内容</a></li>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="contact.php">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav" id="mobile-nav" role="menu" aria-hidden="true">
+          <a href="index.html">トップ</a>
+          <a href="business.html">事業内容</a>
+          <a href="company.html">会社概要</a>
+          <a href="contact.php">お問い合わせ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>テクノロジーで、明日をもっとやさしく。</h1>
+          <p>
+            Midberry Corp.は、システム開発を通じて企業の成長と社会の課題解決を支えます。<br />
+            ふんわりとしたイメージに寄り添う pastel orange の世界観で、複雑なITをもっと身近に。
+          </p>
+          <div class="cta-group">
+            <a class="button" href="business.html">サービスを見る</a>
+            <a class="button secondary" href="contact.php">お問い合わせ</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=80" alt="柔らかな色味の仕事風景" style="width: 100%; border-radius: 28px; box-shadow: var(--shadow);" />
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-container">
+          <div>
+            <h2 class="section-title">私たちができること</h2>
+            <p class="section-subtitle">
+              システム開発の専門家として、お客様のビジネス課題に寄り添いながら、戦略から開発・運用までワンストップでサポートします。
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>クラウドネイティブ開発</h3>
+              <p>最新のクラウドプラットフォームを活用し、スケーラブルで堅牢なシステムを短期間で構築します。</p>
+            </article>
+            <article class="card">
+              <h3>DX推進コンサルティング</h3>
+              <p>業務分析からPoC、プロダクト開発まで、DXプロジェクトの全工程を伴走支援します。</p>
+            </article>
+            <article class="card">
+              <h3>UI/UXデザイン</h3>
+              <p>利用者視点で美しい体験を設計し、使いやすさとブランド価値を両立させるデジタル体験を創出します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-container">
+          <div>
+            <h2 class="section-title">選ばれる理由</h2>
+            <p class="section-subtitle">
+              Midberry Corp.は専門性と柔軟性を兼ね備えたチーム。プロジェクトのフェーズごとに最適な体制を組み、期待を超える成果をお届けします。
+            </p>
+          </div>
+          <ul class="values">
+            <li>
+              <strong>技術力の高さ</strong><br />
+              フルスタックエンジニアとデザイナーが連携し、開発速度と品質を両立します。
+            </li>
+            <li>
+              <strong>透明性のあるコミュニケーション</strong><br />
+              プロジェクト状況をわかりやすく共有し、信頼関係を築きます。
+            </li>
+            <li>
+              <strong>セキュリティ重視の設計</strong><br />
+              脅威分析から対策、運用監視まで一気通貫でサポートします。
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© <span id="year"></span> Midberry Corp. All rights reserved.</small>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+        <a href="#">Qiita</a>
+      </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
