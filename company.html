@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>会社概要 | Midberry Corp.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <a class="brand" href="index.html">Midberry Corp.</a>
+        <button class="mobile-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">トップ</a></li>
+            <li><a href="business.html">事業内容</a></li>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="contact.php">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav" id="mobile-nav" role="menu" aria-hidden="true">
+          <a href="index.html">トップ</a>
+          <a href="business.html">事業内容</a>
+          <a href="company.html">会社概要</a>
+          <a href="contact.php">お問い合わせ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-container">
+          <div>
+            <h1 class="section-title">会社概要</h1>
+            <p class="section-subtitle">
+              Midberry Corp.は、テクノロジーを通じてビジネスに温もりを届けるシステム開発会社です。信頼と創造性を大切にしながら、持続可能な未来を描きます。
+            </p>
+          </div>
+          <table class="table">
+            <tbody>
+              <tr>
+                <th>会社名</th>
+                <td>Midberry Corp.</td>
+              </tr>
+              <tr>
+                <th>設立</th>
+                <td>2016年4月1日</td>
+              </tr>
+              <tr>
+                <th>所在地</th>
+                <td>〒150-0001 東京都渋谷区神宮前1-2-3</td>
+              </tr>
+              <tr>
+                <th>代表者</th>
+                <td>代表取締役 CEO　三堂 杏果</td>
+              </tr>
+              <tr>
+                <th>事業内容</th>
+                <td>
+                  システム開発、クラウドインフラ構築、データ活用支援、UX/UIデザイン、DX推進コンサルティング
+                </td>
+              </tr>
+              <tr>
+                <th>取引実績</th>
+                <td>金融、製造、流通、小売、教育、スタートアップ など</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-container">
+          <div>
+            <h2 class="section-title">私たちのビジョン</h2>
+            <p class="section-subtitle">
+              「人に寄り添うテクノロジー」をテーマに、社会にやさしいソリューションを提供することを目指しています。
+            </p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>Warm Technology</h3>
+              <p>技術だけでなく、その先にいる人の感情や体験に寄り添うプロダクトづくりを大切にしています。</p>
+            </article>
+            <article class="card">
+              <h3>Sustainable Growth</h3>
+              <p>長期的な視点でお客様と歩み、環境・社会・経済が調和する成長をデザインします。</p>
+            </article>
+            <article class="card">
+              <h3>Creative Collaboration</h3>
+              <p>多様な専門性を持つメンバーが協働し、新たな価値を生み出すチームカルチャーを育んでいます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© <span id="year"></span> Midberry Corp. All rights reserved.</small>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+        <a href="#">Qiita</a>
+      </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
